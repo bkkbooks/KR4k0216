@@ -5,7 +5,7 @@ canonical_set:
   hash: sha256:80d2d927b8deb12efb4a2db45a88623d21d8eb0caa5df4e1fce34edd8ec300b3
 assets:
   parts:
-  - {seq: 1, filename: KR4k0216_001.yaml, hash: 'sha256:9aa28476a3e8eb1b99c39cbe95bffbb4e323657952122a03f5875815057b18a8'}
+  - {seq: 1, filename: KR4k0216_001.yaml, hash: 'sha256:0efb6aa0ac9b3f2b75998f9558c13dfce618b502f6a4223042099863c2da258e'}
   - {seq: 2, filename: KR4k0216_002.yaml, hash: 'sha256:a837e766f6ab0209d5cafa68e7b746ad53ebf7a6368780af3a8fd61e8e19dbf4'}
   - {seq: 3, filename: KR4k0216_003.yaml, hash: 'sha256:2fdbeb43738939670fa7ec4692ffbbbb49f601377e7ccfd57d7b6a59205eb918'}
   - {seq: 4, filename: KR4k0216_004.yaml, hash: 'sha256:16c78b781abd2c0cebf9a8e15b05a95cfe289ed120a5eb123f8086132f5015f8'}
@@ -107,7 +107,7 @@ assets:
   - {seq: 100, filename: KR4k0216_100.yaml, hash: 'sha256:d03edf68ce403bc9ebd01ddcbb19ae0c77befb7673f8efa2a7fa7133c13ad6d2'}
   - {seq: 101, filename: KR4k0216_101.yaml, hash: 'sha256:60e84f9b6bbb94f97607ace18f06d9adb736e1097bd98eb6717be366bdeac857'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR4k0216_001.markers.yaml, hash: 'sha256:4d7541c6a7d0a5120e9fdef3e9e2fee4d83065bfa9d9413a2993990b52432ca0'}
+  - {seq: 1, role: markers, filename: assets/KR4k0216_001.markers.yaml, hash: 'sha256:8a93166f7af93daefce502affecd456cad50e39299ecbbb719678927601c3aed'}
   - {seq: 2, role: markers, filename: assets/KR4k0216_002.markers.yaml, hash: 'sha256:108bb0cf6ef2dff58ea06b9997b14ab0850913e0cc2cb0218714de3ad3fc4e00'}
   - {seq: 3, role: markers, filename: assets/KR4k0216_003.markers.yaml, hash: 'sha256:4bfad83aea1d15a0ecde1fff299e534699ae7f5697fb6dcea113e9b192f5a4ab'}
   - {seq: 4, role: markers, filename: assets/KR4k0216_004.markers.yaml, hash: 'sha256:e0fb24d3e038d491a80d7d64e7eeb6e47cdf246ee3fe7cc9efecc7d7b6e36c0c'}
@@ -213,7 +213,7 @@ table_of_contents:
     seq: 1
     marker_id: KR4k0216_tls_001-h
     span:
-    - front
+    - body
     - 0
     - 289
   label: 序
@@ -1230,7 +1230,7 @@ metadata:
     path: data/tls/KR4k0216.xml
   edition:
     short: bkk
-hash: sha256:f31fb4e31139f4cdc11dbe8d42dd8481814d7de7c094145365d1e82b10477e29
+hash: sha256:50505c05fb9a16dfbc81b2e0200ec1a3080cddb9cd47e53eb8d4313fa7c5a78d
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
